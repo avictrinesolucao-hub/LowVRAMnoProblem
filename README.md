@@ -26,7 +26,11 @@ wall-clock and include loading the model.
 | H3 33B, stock 2K regenerate settings | 43.4 min | reference |
 | H3 33B + this recipe | 14.9 min | clean face, correct scene |
 | **Singularity V2 33B + this recipe + skin prompt** | **15.6 min** | more natural light and textures, real-looking skin, accessories kept |
-| Same, 1 phase-2 step instead of 2 | ~9 min | eyes and glasses go soft |
+| **Singularity V2 pruned 20B + same recipe and prompt** (`--model 20b`) | **14.4 min** | close to the 33B: face, glasses and scene kept; a large prop started smaller in the first second |
+| 33B, 1 phase-2 step instead of 2 | ~9 min | eyes and glasses go soft |
+
+The 20B is a 21 GB download instead of 34 GB and is about a minute faster. The 33B followed the prompt a
+little more closely in this test (one seed), so it stays the default.
 
 ## What the recipe does
 
@@ -80,8 +84,7 @@ See [`prompts/TEMPLATE.md`](prompts/TEMPLATE.md) for the full template and an ex
 - **RAM:** tested only with 32 GB. The 33B int8 weights are 34 GB, more than that RAM, and profile 5 still
   runs them. **Less RAM has not been tested.** If you try 16 GB, start with the pruned 20B
   (`--model 20b`, 21 GB), which uses profile 4. Please open an issue with your numbers either way.
-- **20B pruned:** it rendered a clean 544x960 test in 9.4 min (20 steps, no speed LoRAs). It has not been
-  tested yet with this 1080p recipe.
+- **20B pruned:** tested with the full 1080p recipe at profile 4: 14.4 min per clip (see the results table).
 - **Disk:** ~70 GB (33B, LoRAs, text encoder, VAEs).
 
 ## Credits and licences

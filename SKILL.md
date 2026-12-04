@@ -13,6 +13,8 @@ from a structured prompt plus reference images. Everything runs locally in WanGP
 - NVIDIA GPU with **8 GB VRAM or more**. Tested on an RTX 4060 8 GB.
 - System RAM: tested only with 32 GB. The 33B weights are 34 GB, and WanGP's memory profile 5 (very low RAM)
   still runs them. Less RAM is untested: try the pruned 20B (21 GB) first and tell the user it is untested.
+- The pruned 20B (`--model 20b`) also runs the full 1080p recipe: 14.4 min per clip on the RTX 4060, with
+  results close to the 33B. Offer it when disk space or download size matters.
 - Disk: ~70 GB free for the 33B, the LoRAs and WanGP's own encoders.
 - On Windows run Python as `py` (the `python3` command can be a Store shortcut).
 
