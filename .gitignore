@@ -1,0 +1,7 @@
+jobs/
+renders/
+*.mp4
+*.png
+*.jpg
+*.safetensors
+__pycache__/
