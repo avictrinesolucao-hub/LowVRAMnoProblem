@@ -64,7 +64,10 @@ On Linux or macOS, use `python` instead of `py`.
 
 ### As a Claude Code skill
 
-Copy this folder to `~/.claude/skills/lowvram-no-problem/`. Then ask Claude Code, for example, to "make a
+Download [`lowvram-no-problem.zip`](https://github.com/avictrinesolucao-hub/LowVRAMnoProblem/releases/latest/download/lowvram-no-problem.zip)
+from the [latest release](https://github.com/avictrinesolucao-hub/LowVRAMnoProblem/releases/latest) and unzip it
+into `~/.claude/skills/`, so you get `~/.claude/skills/lowvram-no-problem/SKILL.md`. (Or copy this folder to
+`~/.claude/skills/lowvram-no-problem/`.) Then ask Claude Code, for example, to "make a
 1080p H3 clip of this person walking out of this shop".
 
 ## The prompt pattern
